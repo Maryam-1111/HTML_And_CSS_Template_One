@@ -393,7 +393,7 @@ body {
     align-items: center;
     flex-wrap: wrap
 }
-.contacts .info .lable {
+.contacts .info .label {
     font-size: 35px;
     font-weight: 800;
     color: var(--secondary-color);
@@ -418,8 +418,8 @@ body {
     margin-left: 10px;
     color: var(--secondary-color);
 }
-@media (max-width: 767) {
-    .contacts .info .lable ,
+@media (max-width: 767px) {
+    .contacts .info .label ,
     .contacts .info .link {
         font-size: 25px;
     }
